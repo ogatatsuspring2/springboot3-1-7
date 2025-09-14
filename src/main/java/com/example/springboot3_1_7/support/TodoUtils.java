@@ -1,4 +1,4 @@
-package com.example.springboot3_1_7.supprot;
+package com.example.springboot3_1_7.support;
 
 import java.sql.Date;
 import java.text.ParseException;

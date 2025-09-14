@@ -13,7 +13,7 @@ import org.springframework.web.bind.annotation.PostMapping;
 import com.example.springboot3_1_7.entity.Todo;
 import com.example.springboot3_1_7.form.TodoData;
 import com.example.springboot3_1_7.service.TodoService;
-import com.example.springboot3_1_7.supprot.TodoUtils;
+import com.example.springboot3_1_7.support.TodoUtils;
 
 @Controller
 public class TodoController {

@@ -9,7 +9,7 @@ import com.example.springboot3_1_7.entity.Todo;
 import com.example.springboot3_1_7.form.TodoData;
 import com.example.springboot3_1_7.repository.TodoRepository;
 import com.example.springboot3_1_7.service.TodoService;
-import com.example.springboot3_1_7.supprot.TodoUtils;
+import com.example.springboot3_1_7.support.TodoUtils;
 
 @Service
 public class TodoServiceImpl implements TodoService {
